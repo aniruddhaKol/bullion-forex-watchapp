@@ -1,8 +1,14 @@
 # Bullion Forex
 
-Zepp OS app for Amazfit Bip Max (432 × 514). Version 1.0.16.
+Zepp OS app for Amazfit Bip Max (432 × 514). Version 1.0.17.
 
-![Preview](previews/watchface-preview.png)
+Indian IBJA gold, silver and platinum benchmarks and daily USD/EUR/GBP rates, from the Bullion Forex rates API. Rates reload when over 24 hours old, or on tap.
+
+| Dashboard | Sources | Quote date |
+|---|---|---|
+| ![Dashboard](previews/Store-Preview-1-v1.0.17.png) | ![About](previews/Store-Preview-2-v1.0.17.png) | ![Date peek](previews/Store-Preview-3-v1.0.17.png) |
+
+Screens captured on the Zepp OS Simulator (Bip Max firmware) with live rates.
 
 ## Project layout
 

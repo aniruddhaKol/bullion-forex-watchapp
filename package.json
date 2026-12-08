@@ -1,6 +1,7 @@
 {
   "name": "app.adc.bullionforex",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "private": true,
-  "description": "Bullion Forex for Zepp OS"
+  "author": "Aniruddha DuttaChowdhury",
+  "description": "ADChowdhury Bullion Forex for Zepp OS"
 }

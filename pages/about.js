@@ -8,10 +8,10 @@ Page({
       x:Math.round(width*.1),y:Math.round(y*scale),w:Math.round(width*.8),h:Math.round(h*scale),
       text:value,text_size:Math.round(size*scale),color,align_h:align.CENTER_H,align_v:align.CENTER_V,text_style:text_style.WRAP})
     text('Bullion Forex · ADChowdhury',35,42,21,0xffdf4f)
-    text('Gold/silver 999\nIBJA via TrackLivePrice\nBenchmark excludes GST\nand making charges.',82,106,18)
-    text('trackliveprice.com/methodology/\nThird-party feed; original-source terms apply.',191,72,14,0xffdf4f)
-    text('Platinum: international spot estimate\nGold API USD/oz × USD/INR\n× 10 ÷ 31.1034768',265,82,16)
-    text('Forex: Frankfurter daily reference\nGold/silver cache: 1 hour\nDate tap: quote date + AM/PM',348,78,16)
+    text('Gold/silver/platinum 999\nIBJA (ibjarates.com)\nBenchmark excludes GST\nand making charges.',82,106,18)
+    text('Indian Bullion and Jewellers Association.\nOriginal-source terms apply.',191,72,14,0xffdf4f)
+    text('Platinum without IBJA rate:\nGold API spot estimate\n× USD/INR (date tap: EST)',265,82,16)
+    text('Forex: Frankfurter (ECB) daily\nReload: 24 h, or tap a rate\nDate tap: quote date + AM/PM',348,78,16)
     text('Aniruddha DuttaChowdhury\napp.adc.bullionforex\nSwipe back to dashboard',427,54,14,0xffdf4f)
   }
 })

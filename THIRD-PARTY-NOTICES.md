@@ -12,7 +12,7 @@ The bundled Zepp sample bridge/helper components under `shared/` (including the 
 
 ## Provider data
 
-Preserve [source notices](docs/SOURCE-NOTICES.md) and all versioned `SOURCE-NOTICES.md` files in `releases/`. These distinguish IBJA via TrackLivePrice, Gold API platinum estimates and Frankfurter forex data. Data, provider marks and associated terms are not relicensed by PolyForm.
+Preserve [source notices](docs/SOURCE-NOTICES.md) and all versioned `SOURCE-NOTICES.md` files in `releases/`. Since v1.0.17 all rates come from the Bullion Forex rates API: IBJA (ibjarates.com) gold, silver and platinum, a Gold API international platinum estimate only when IBJA has none, and Frankfurter forex data. Earlier release notices describe IBJA via TrackLivePrice. Data, provider marks and associated terms are not relicensed by PolyForm.
 
 ## Unresolved font and artwork permissions — manual review required
 
